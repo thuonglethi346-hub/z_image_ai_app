@@ -1,0 +1,18 @@
+{
+  "name": "thuonglethi346-hub/z_image_ai_app",
+  "description": "Metadata package for https://z-image-ai.app.",
+  "type": "library",
+  "license": "MIT",
+  "homepage": "https://z-image-ai.app",
+  "require": {
+    "php": ">=7.4"
+  },
+  "autoload": {
+    "psr-4": {
+      "Backlink\\": "php/src/"
+    }
+  },
+  "keywords": [
+    "z_image_ai_app"
+  ]
+}
